@@ -1,0 +1,3 @@
+## serve
+
+After providing <a href="https://github.com/szotaa/reppery/wiki/Required-environment-variables">required enviorment variables<a/> for dev profile, running `./gradlew serve --parralel` command from root project directory will launch both backend and frontend applications in dev profiles with live reload enabled. Frontend application will be served at `localhost:4200` whereas backend api will be available at `localhost:8080`.
