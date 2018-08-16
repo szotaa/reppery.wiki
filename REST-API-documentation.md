@@ -15,23 +15,24 @@ Dynamic REST documentation is generated using SpringFox. You can acces documenta
 - `/deck` - flashcard decks management related endpoints
 - `/revision` - endpoints used when user is studying his flashc
 
-## auth endpoint
+## endpoints
+### auth endpoints
 
 - **POST** `/auth` - retrieves JWT token for specified credientials
 
 Example request body: `{"email": "user@email.com", "password": "password"}`
 
-## user endpoint
+### user endpoint
 
 - **POST** `/user` - registers new account
 
 Example request body: `{"email": "user@email.com", "password": "password"}`
 
-## activation endpoint
+### activation endpoint
 
 - **POST** `/activate/{emailActivationToken}` - activates account with specified emailActivationToken
 
-## flashcard endpoint
+### flashcard endpoint
 
 - **POST** `/flashcard/{deckId}` - adds flashcard to deck with specified id
 - **GET** `/flashcard/{id}` - returns flashcard with specified id 
@@ -40,16 +41,16 @@ Example request body: `{"email": "user@email.com", "password": "password"}`
 
 Example request body: `{"title": "title", "front": "front", "back": "back"}`
 
-## deck endpoint
+### deck endpoint
 
 - **POST** `/deck` - creates new deck
 - **GET** `/deck` - returns all decks owned by currently logged in user 
 
 Example request body: `{"title": "title"}`
 
-## revision endpoint
+### revision endpoint
 
 - **GET** `/revise/{deckId}` - returns all due flashcards from deck with specified id
 - **POST** `/revise/{id}` - processes answer for flashcard with specified id
 
-Example request body `1` (answerQuality)
+Example request body: `1` (answerQuality)
