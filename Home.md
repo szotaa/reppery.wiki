@@ -7,5 +7,5 @@
     1. Used technologies
 1. Build process
 1. Backend
-    1. REST API documentation
+    1. <a href="https://github.com/szotaa/reppery/wiki/REST-API-documentation">REST API documentation</a>
 1. Frontend
