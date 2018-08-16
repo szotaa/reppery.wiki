@@ -16,7 +16,7 @@ Dynamic REST documentation is generated using SpringFox. You can acces documenta
 - `/revision` - endpoints used when user is studying his flashc
 
 ## endpoints
-### auth endpoints
+### auth endpoint
 
 - **POST** `/auth` - retrieves JWT token for specified credientials
 
