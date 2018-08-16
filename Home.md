@@ -1,5 +1,5 @@
 # welcome to official reppery documentation!
-## table of contents
+### table of contents
 1. **general**
     1. <a href="https://github.com/szotaa/reppery/wiki/Required-environment-variables">required environment 
 variables</a>
