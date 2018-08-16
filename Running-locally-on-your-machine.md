@@ -1,6 +1,6 @@
 ## build
 
-After providing all <a href="https://github.com/szotaa/reppery/wiki/Required-environment-variables">required enviorment variables<a/> build fat jar file using `./gradlew stage` command from root project directory. Resulting jar can be found in `/reppery-backend/build/libs/` directory.
+After providing all <a href="https://github.com/szotaa/reppery/wiki/Required-environment-variables">required enviorment variables<a/> for prod profile build fat jar file using `./gradlew stage` command from root project directory. Resulting jar can be found in `/reppery-backend/build/libs/` directory.
 
 ## execute
 
